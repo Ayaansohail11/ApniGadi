@@ -1,0 +1,204 @@
+{
+  "users": [
+    {
+      "id": "1760734297508",
+      "name": "Ayaan Sohail",
+      "email": "ayaansohail69@gmail.com",
+      "password": "$2a$12$tkNGwsIudBaZgvFfdzGPJuxJSYj6hSXO0Lp2k/tJA8f8NlWjsRBUi",
+      "createdAt": "2025-10-17T20:51:37.508Z"
+    }
+  ],
+  "listings": [
+    {
+      "_id": "1760735919891",
+      "title": "4MATIC",
+      "vehicleType": "Car",
+      "brand": "mercedes-benz",
+      "model": "GLC 300 4MATIC",
+      "year": 2025,
+      "price": 50000,
+      "mileage": 120,
+      "description": "sdhkasj",
+      "location": "kolkata",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "ownerType": "First Owner",
+      "images": [
+        "1760735919883-718636464.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-17T21:18:39.891Z",
+      "updatedAt": "2025-10-17T21:18:39.891Z"
+    },
+    {
+      "_id": "1760736216079",
+      "title": "VIN Y457120",
+      "vehicleType": "Car",
+      "brand": "BMW",
+      "model": "BMW 330Li",
+      "year": 2025,
+      "price": 6045000,
+      "mileage": 220,
+      "description": "best",
+      "location": "kolkata",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "ownerType": "First Owner",
+      "images": [
+        "1760736216074-410986885.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-17T21:23:36.080Z",
+      "updatedAt": "2025-10-17T21:23:36.080Z"
+    },
+    {
+      "_id": "1760736341368",
+      "title": "RTR 160",
+      "vehicleType": "Bike",
+      "brand": "TVS",
+      "model": "TVS Apache RTR 160",
+      "year": 2025,
+      "price": 19998,
+      "mileage": 40,
+      "description": "bike good condition",
+      "location": "delhi",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "ownerType": "Second Owner",
+      "images": [
+        "1760736341353-153741657.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-17T21:25:41.368Z",
+      "updatedAt": "2025-10-17T21:25:41.369Z"
+    },
+    {
+      "_id": "1760737861208",
+      "title": "honda",
+      "vehicleType": "Car",
+      "brand": "honda",
+      "model": "eHEV",
+      "year": 2025,
+      "price": 5225222,
+      "mileage": 120,
+      "description": "jsahhdalkdnapd",
+      "location": "patna",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "ownerType": "Third Owner",
+      "images": [
+        "1760737861199-858386079.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-17T21:51:01.208Z",
+      "updatedAt": "2025-10-17T21:51:01.208Z"
+    },
+    {
+      "_id": "1761488338457",
+      "title": " swift",
+      "vehicleType": "Car",
+      "brand": "maruti suzuki",
+      "model": "LXI",
+      "year": 2019,
+      "price": 435000,
+      "mileage": 38998,
+      "description": "ADDITIONAL VEHICLE INFORMATION:\r\nABS: Yes\r\nAccidental: No\r\nAdjustable External Mirror: Power\r\nAdjustable Steering: Yes\r\nAir Conditioning: Automatic Climate Control\r\nNumber of Airbags: 2 airbags\r\nAnti Theft Device: Yes\r\nAux Compatibility: Yes\r\nBattery Condition: New\r\nBluetooth: Yes\r\nVehicle Certified: Yes\r\nColor: Grey\r\nCruise Control: Yes\r\nEngine Capacity/Displacement (in Cc): 1200\r\nInsurance Type: Comprehensive\r\nLock System: Remote Controlled Central\r\nMake Month: July\r\nNavigation System: Yes\r\nParking Sensors: Yes\r\nPower steering: Yes\r\nPower Windows: Front & rear\r\nAM/FM Radio: Yes\r\nRear Parking Camera: Yes\r\nRegistration Place: DL\r\nExchange: Yes\r\nFinance: Yes\r\nService History: Available\r\nTyre Condition: New\r\nUSB Compatibility: Yes\r\n",
+      "location": "Delhi",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "ownerType": "First Owner",
+      "images": [
+        "1761488338438-615760040.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-26T14:18:58.457Z",
+      "updatedAt": "2025-10-26T14:18:58.457Z"
+    },
+    {
+      "_id": "1761488632140",
+      "title": "honda shine",
+      "vehicleType": "Bike",
+      "brand": "Honda",
+      "model": "LXI",
+      "year": 2015,
+      "price": 45000,
+      "mileage": 65000,
+      "description": "model 15th \r\ncondition is pretty good\r\nmilage giving 55 km/h",
+      "location": "kolkata",
+      "condition": "Good",
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "ownerType": "First Owner",
+      "images": [
+        "1761488632117-872522632.png"
+      ],
+      "isHotDeal": false,
+      "badges": [
+        "New Listing"
+      ],
+      "createdBy": {
+        "_id": "user1",
+        "name": "Current User",
+        "email": "user@example.com"
+      },
+      "createdAt": "2025-10-26T14:23:52.140Z",
+      "updatedAt": "2025-10-26T14:23:52.140Z"
+    }
+  ],
+  "favorites": [
+    "1761488338457",
+    "1761488632140"
+  ],
+  "userProfile": {
+    "name": "Ayaan Sohail",
+    "phone": "+917044840930",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "updatedAt": "2025-10-28T09:09:22.715Z"
+  }
+}
