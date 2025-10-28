@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ApniGadi - MERN Stack Marketplace
 
 A modern, interactive platform for buying and selling second-hand cars and bikes with Netflix-style UI and iPhone-style minimal design.
@@ -181,3 +182,7 @@ This project is licensed under the MIT License.
 ## 👨‍💻 Author
 
 Created with ❤️ for the ApniGadi marketplace platform.
+=======
+# ApniGadi
+ApniGadi is a modern MERN Stack web application designed to provide a seamless experience for buying and selling second-hand cars and bikes. Built with React.js, Node.js, Express, and MongoDB, ApniGadi offers a premium, visually appealing platform inspired by Netflix’s modern layout and Apple’s minimalist iPhone design.
+>>>>>>> c9570fd306b73c3e80fbbe553abb46b839c6292a
